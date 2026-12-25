@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>JobBoard - Find Your Dream Job</title>
+
+    <!-- Bulma CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar is-dark">
+      <div class="navbar-brand">
+        <a
+          role="button"
+          class="navbar-burger"
+          aria-label="menu"
+          aria-expanded="false"
+          data-target="jobNavbar"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </a>
+        <a class="navbar-item" href="jobs.html">
+          <strong>JobBoard</strong>
+        </a>
+      </div>
+
+      <div id="jobNavbar" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Portfolio</a>
+          <a class="navbar-item" href="#jobs">Find Jobs</a>
+          <a class="navbar-item" href="#about">About</a>
+          <a class="navbar-item" href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero job-hero is-medium">
+      <div class="hero-body has-text-centered">
+        <p class="title is-1">Find Your Dream Job</p>
+
+        <p class="subtitle is-4">
+          Discover thousands of opportunities and build your future.
+        </p>
+      </div>
+    </section>
+
+    <!-- SEARCH SECTION -->
+    <section class="section">
+      <div class="container">
+        <h2 class="title has-text-centered">Search for Jobs</h2>
+
+        <div class="columns">
+          <div class="column is-5">
+            <input
+              id="jobKeyword"
+              class="input"
+              type="text"
+              placeholder="Job title or keyword"
+            />
+          </div>
+
+          <div class="column is-4">
+            <input
+              id="jobLocation"
+              class="input"
+              type="text"
+              placeholder="Location"
+            />
+          </div>
+
+          <div class="column is-3">
+            <button id="searchButton" class="button is-primary is-fullwidth">
+              Search Jobs
+            </button>
+          </div>
+        </div>
+
+        <p id="searchMessage" class="has-text-centered mt-4"></p>
+      </div>
+    </section>
+
+    <!-- JOB LISTINGS -->
+    <section class="section has-background-light" id="jobs">
+      <div class="container">
+        <h2 class="title has-text-centered">Latest Job Opportunities</h2>
+
+        <div class="columns is-multiline">
+          <!-- JOB 1 -->
+          <div class="column is-6">
+            <div class="box job-card">
+              <span class="tag is-primary">Full Time</span>
+
+              <h3 class="title is-4 mt-3">Web Developer</h3>
+
+              <p class="subtitle is-6">Tech Solutions</p>
+
+              <p>📍 Tunis, Tunisia</p>
+
+              <p class="mt-2">
+                We are looking for a motivated Web Developer with HTML and CSS
+                skills.
+              </p>
+              <a href="job-details.html" class="button is-info">
+                View Details
+              </a>
+              <button class="button is-primary apply-btn" type="button">
+                Apply Now
+              </button>
+            </div>
+          </div>
+
+          <!-- JOB 2 -->
+          <div class="column is-6">
+            <div class="box job-card">
+              <span class="tag is-info">Internship</span>
+
+              <h3 class="title is-4 mt-3">UI/UX Designer</h3>
+
+              <p class="subtitle is-6">Creative Studio</p>
+
+              <p>📍 Nabeul, Tunisia</p>
+
+              <p class="mt-2">
+                We need a creative designer interested in modern interfaces.
+              </p>
+              <a href="uiux-details.html" class="button is-info">
+                View Details
+              </a>
+              <button class="button is-primary apply-btn" type="button">
+                Apply Now
+              </button>
+            </div>
+          </div>
+
+          <!-- JOB 3 -->
+          <div class="column is-6">
+            <div class="box job-card">
+              <span class="tag is-success">Part Time</span>
+
+              <h3 class="title is-4 mt-3">Python Developer</h3>
+
+              <p class="subtitle is-6">Digital Company</p>
+
+              <p>📍 Sousse, Tunisia</p>
+
+              <p class="mt-2">
+                Looking for a Python developer interested in software
+                development.
+              </p>
+              <a href="python-details.html" class="button is-info">
+                View Details
+              </a>
+              <button class="button is-primary apply-btn" type="button">
+                Apply Now
+              </button>
+            </div>
+          </div>
+
+          <!-- JOB 4 -->
+          <div class="column is-6">
+            <div class="box job-card">
+              <span class="tag is-warning">Remote</span>
+
+              <h3 class="title is-4 mt-3">Graphic Designer</h3>
+
+              <p class="subtitle is-6">Design Agency</p>
+
+              <p>📍 Remote</p>
+
+              <p class="mt-2">
+                Create visual content and attractive graphic designs.
+              </p>
+              <a href="graphic-details.html" class="button is-info">
+                View Details
+              </a>
+              <button class="button is-primary apply-btn" type="button">
+                Apply Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="container has-text-centered">
+        <h2 class="title">About JobBoard</h2>
+
+        <p>
+          JobBoard is an online recruitment platform that connects job seekers
+          with companies. Our goal is to make job searching easier and faster.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section has-background-light" id="contact">
+      <div class="container has-text-centered">
+        <h2 class="title">Contact Us</h2>
+
+        <p>Email: contact@jobboard.com</p>
+
+        <p>Location: Tunisia</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer has-background-dark">
+      <div class="content has-text-centered has-text-white">
+        <p>© 2026 JobBoard - All Rights Reserved</p>
+
+        <p>Designed with HTML, CSS and Bulma</p>
+      </div>
+    </footer>
+    <!-- Apply Form Modal -->
+    <div class="modal" id="applyModal">
+      <div class="modal-background"></div>
+
+      <div class="modal-card">
+        <header class="modal-card-head">
+          <p class="modal-card-title">Apply for Job</p>
+          <button class="delete" id="closeModal" aria-label="close"></button>
+        </header>
+
+        <section class="modal-card-body">
+          <form id="applyForm">
+            <div class="field">
+              <label class="label">Job Title</label>
+              <input class="input" id="selectedJob" type="text" readonly />
+            </div>
+
+            <div class="field">
+              <label class="label">Full Name</label>
+              <input
+                class="input"
+                type="text"
+                placeholder="Your full name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label class="label">Email</label>
+              <input
+                class="input"
+                type="email"
+                placeholder="Your email"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label class="label">Phone</label>
+              <input
+                class="input"
+                type="tel"
+                placeholder="Your phone number"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label class="label">Upload CV</label>
+              <input
+                class="input"
+                type="file"
+                accept=".pdf,.doc,.docx"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label class="label">Message</label>
+              <textarea
+                class="textarea"
+                placeholder="Write a message"
+              ></textarea>
+            </div>
+
+            <button class="button is-primary is-fullwidth" type="submit">
+              Submit Application
+            </button>
+          </form>
+
+          <p id="formMessage" class="has-text-centered mt-4"></p>
+        </section>
+      </div>
+    </div>
+    <script src="jobs.js"></script>
+  </body>
+</html>
